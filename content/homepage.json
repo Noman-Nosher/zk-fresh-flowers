@@ -1,0 +1,53 @@
+{
+  "hero": {
+    "title": "Fresh Flowers Delivered to Your Door",
+    "subtitle": "Beautiful, handcrafted arrangements for every occasion",
+    "ctaText": "Order Now",
+    "ctaLink": "/products-services",
+    "secondaryCtaText": "Learn More",
+    "secondaryCtaLink": "/about",
+    "image": "https://images.unsplash.com/photo-1563241522-2e2e0d0e8b8b?w=1600&h=900&fit=crop"
+  },
+  "whyChooseUs": {
+    "title": "Why Choose ZK Fresh Flowers",
+    "subtitle": "Your trusted local florist in Toronto",
+    "features": [
+      {
+        "title": "Fresh Daily",
+        "description": "We source the freshest flowers daily from trusted local growers",
+        "icon": "fresh"
+      },
+      {
+        "title": "Expert Design",
+        "description": "Our experienced florists create stunning, unique arrangements",
+        "icon": "design"
+      },
+      {
+        "title": "Same-Day Delivery",
+        "description": "Order before 2 PM for same-day delivery throughout Toronto",
+        "icon": "delivery"
+      },
+      {
+        "title": "Satisfaction Guaranteed",
+        "description": "100% satisfaction guarantee on all our arrangements",
+        "icon": "guarantee"
+      }
+    ]
+  },
+  "featuredServices": {
+    "title": "Our Services",
+    "subtitle": "From custom arrangements to wedding flowers, we have you covered",
+    "services": ["custom-arrangements", "wedding-flowers", "same-day-delivery"]
+  },
+  "testimonials": {
+    "title": "What Our Customers Say",
+    "subtitle": "Don't just take our word for it"
+  },
+  "specialOffer": {
+    "title": "Special Offer",
+    "description": "Get 15% off your first order when you subscribe to our newsletter",
+    "ctaText": "Subscribe Now",
+    "ctaLink": "/contact"
+  }
+}
+

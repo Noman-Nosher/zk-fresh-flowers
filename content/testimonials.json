@@ -1,0 +1,45 @@
+{
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Sarah Johnson",
+      "location": "Toronto, ON",
+      "rating": 5,
+      "text": "ZK Fresh Flowers created the most beautiful wedding arrangements! The team was professional, responsive, and the flowers were absolutely stunning. Highly recommend!",
+      "service": "Wedding Flowers"
+    },
+    {
+      "id": 2,
+      "name": "Michael Chen",
+      "location": "Toronto, ON",
+      "rating": 5,
+      "text": "I've been using their subscription service for 6 months now. Every delivery is fresh, beautiful, and exactly what I ordered. Great value and excellent service!",
+      "service": "Flower Subscription"
+    },
+    {
+      "id": 3,
+      "name": "Emily Rodriguez",
+      "location": "Toronto, ON",
+      "rating": 5,
+      "text": "Same-day delivery saved me when I forgot my anniversary! The arrangement was gorgeous and arrived exactly on time. My wife was thrilled!",
+      "service": "Same-Day Delivery"
+    },
+    {
+      "id": 4,
+      "name": "David Thompson",
+      "location": "Toronto, ON",
+      "rating": 5,
+      "text": "We use ZK Fresh Flowers for our office reception area. The arrangements are always fresh, and the service is reliable. Our clients always comment on how beautiful the flowers are.",
+      "service": "Corporate Services"
+    },
+    {
+      "id": 5,
+      "name": "Lisa Park",
+      "location": "Toronto, ON",
+      "rating": 5,
+      "text": "The custom arrangement I ordered was perfect! They really listened to what I wanted and created something even better than I imagined. Will definitely order again!",
+      "service": "Custom Arrangements"
+    }
+  ]
+}
+

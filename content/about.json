@@ -1,0 +1,37 @@
+{
+  "mission": {
+    "title": "Our Mission",
+    "content": "At ZK Fresh Flowers Inc., we are dedicated to bringing the beauty and joy of fresh flowers to our community in Toronto. We believe that flowers have the power to brighten any day, celebrate special moments, and express emotions when words aren't enough. Our mission is to provide exceptional floral arrangements and outstanding customer service, making every interaction memorable."
+  },
+  "history": {
+    "title": "Our Story",
+    "content": "ZK Fresh Flowers Inc. was incorporated in August 2025 with a vision to become Toronto's premier florist. Founded with a passion for floral design and a commitment to quality, we've quickly established ourselves as a trusted name in the Toronto floral community. Our team of experienced florists brings years of expertise and creativity to every arrangement, ensuring that each customer receives something truly special."
+  },
+  "values": [
+    {
+      "title": "Quality",
+      "description": "We use only the freshest, highest-quality flowers sourced from trusted local growers and suppliers."
+    },
+    {
+      "title": "Creativity",
+      "description": "Our florists are artists who create unique, personalized arrangements for every customer."
+    },
+    {
+      "title": "Service",
+      "description": "Customer satisfaction is our top priority. We go above and beyond to ensure every experience is exceptional."
+    },
+    {
+      "title": "Community",
+      "description": "As a local Toronto business, we're committed to supporting our community and building lasting relationships."
+    }
+  ],
+  "guarantee": {
+    "title": "Our Guarantee",
+    "content": "We stand behind every arrangement we create. If you're not completely satisfied with your flowers, we'll make it right. Our freshness guarantee ensures that all flowers are delivered in peak condition, and we offer same-day replacement for any issues."
+  },
+  "team": {
+    "title": "Meet Our Team",
+    "content": "Our team of passionate florists brings years of experience and a love for flowers to every arrangement. While we're a growing business, each team member is carefully selected for their expertise, creativity, and commitment to customer service."
+  }
+}
+

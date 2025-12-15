@@ -1,0 +1,42 @@
+{
+  "company": {
+    "name": "ZK Fresh Flowers Inc.",
+    "legalName": "ZK Fresh Flowers Inc.",
+    "corporationNumber": "1728109-9",
+    "address": {
+      "street": "479 Birchmount Rd",
+      "city": "Toronto",
+      "province": "Ontario",
+      "postalCode": "M1K 1N7",
+      "country": "Canada"
+    },
+    "jurisdiction": "Canada",
+    "incorporationDate": "August 29, 2025",
+    "serviceArea": "Toronto, Ontario, Canada"
+  },
+  "contact": {
+    "phone": "(416) 555-0123",
+    "email": "info@zkfreshflowers.com",
+    "whatsapp": "+14165550123",
+    "hours": {
+      "monday": "9:00 AM - 6:00 PM",
+      "tuesday": "9:00 AM - 6:00 PM",
+      "wednesday": "9:00 AM - 6:00 PM",
+      "thursday": "9:00 AM - 6:00 PM",
+      "friday": "9:00 AM - 6:00 PM",
+      "saturday": "9:00 AM - 5:00 PM",
+      "sunday": "10:00 AM - 4:00 PM"
+    }
+  },
+  "social": {
+    "facebook": "https://facebook.com/zkfreshflowers",
+    "instagram": "https://instagram.com/zkfreshflowers",
+    "twitter": "https://twitter.com/zkfreshflowers"
+  },
+  "seo": {
+    "defaultTitle": "ZK Fresh Flowers Inc. | Fresh Flower Delivery Toronto | Custom Arrangements",
+    "defaultDescription": "ZK Fresh Flowers Inc. offers fresh flower delivery in Toronto. Custom arrangements, wedding flowers, and same-day delivery. Serving Toronto, Ontario since 2025.",
+    "defaultKeywords": "Fresh Flowers Toronto, Flower Delivery Toronto, Custom Flower Arrangements, Florist Near Me, Wedding Flowers Toronto, Same Day Flower Delivery"
+  }
+}
+

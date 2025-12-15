@@ -1,0 +1,84 @@
+{
+  "services": [
+    {
+      "id": "custom-arrangements",
+      "title": "Custom Flower Arrangements",
+      "description": "Personalized floral arrangements designed to match your style and occasion. Our expert florists create unique bouquets tailored to your preferences.",
+      "image": "https://images.unsplash.com/photo-1563241522-2e2e0d0e8b8b?w=800&h=600&fit=crop",
+      "features": [
+        "Personalized design consultation",
+        "Fresh, locally sourced flowers",
+        "Multiple size options",
+        "Same-day delivery available"
+      ],
+      "startingPrice": "$45"
+    },
+    {
+      "id": "wedding-flowers",
+      "title": "Wedding Flowers",
+      "description": "Make your special day unforgettable with our elegant wedding flower packages. From bridal bouquets to centerpieces, we handle every detail.",
+      "image": "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=800&h=600&fit=crop",
+      "features": [
+        "Bridal bouquets",
+        "Boutonnieres and corsages",
+        "Ceremony decorations",
+        "Reception centerpieces",
+        "Free consultation"
+      ],
+      "startingPrice": "$299"
+    },
+    {
+      "id": "same-day-delivery",
+      "title": "Same-Day Delivery",
+      "description": "Need flowers in a hurry? We offer same-day delivery throughout Toronto. Order before 2 PM for delivery the same day.",
+      "image": "https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?w=800&h=600&fit=crop",
+      "features": [
+        "Order by 2 PM for same-day delivery",
+        "Free delivery in downtown Toronto",
+        "Real-time tracking",
+        "Satisfaction guaranteed"
+      ],
+      "startingPrice": "$35"
+    },
+    {
+      "id": "subscription",
+      "title": "Flower Subscription",
+      "description": "Receive fresh flowers weekly or monthly with our subscription service. Perfect for homes and offices.",
+      "image": "https://images.unsplash.com/photo-1606041008023-472dfb5e530f?w=800&h=600&fit=crop",
+      "features": [
+        "Weekly or monthly delivery",
+        "Flexible subscription plans",
+        "Cancel anytime",
+        "10% discount on all subscriptions"
+      ],
+      "startingPrice": "$29/month"
+    },
+    {
+      "id": "corporate",
+      "title": "Corporate Services",
+      "description": "Elevate your office space with our corporate flower arrangements. Regular maintenance and fresh replacements available.",
+      "image": "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=800&h=600&fit=crop",
+      "features": [
+        "Office arrangements",
+        "Regular maintenance",
+        "Bulk pricing available",
+        "Custom corporate packages"
+      ],
+      "startingPrice": "$150/month"
+    },
+    {
+      "id": "funeral",
+      "title": "Funeral & Sympathy",
+      "description": "Express your condolences with our thoughtful sympathy arrangements. Available for same-day delivery.",
+      "image": "https://images.unsplash.com/photo-1606041008023-472dfb5e530f?w=800&h=600&fit=crop",
+      "features": [
+        "Sympathy arrangements",
+        "Wreaths and sprays",
+        "Same-day delivery available",
+        "Compassionate service"
+      ],
+      "startingPrice": "$65"
+    }
+  ]
+}
+
